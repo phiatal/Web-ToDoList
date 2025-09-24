@@ -1,0 +1,60 @@
+header {
+    background-color: var(--second-background-color);
+    padding: 0.1rem;
+    text-align: center;
+}
+.tasks {
+    background-color: var(--second-background-color);
+    width: 18rem;
+    height: 30rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.task {
+    background-color: var(--third-background-color);
+    width: 16rem;
+    height: 2rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding-left: 1rem;
+    gap: 4rem;
+}
+
+.remove-button {
+    background-color: var(--red-button-color);
+}
+
+.remove-button:hover {
+    background-color: var(--red-button-hover-color);
+}
+
+.task-buttons {
+    display: flex;
+    gap: 1rem;
+    padding-right: 1rem;
+}
+
+.control-panel {
+    background-color: var(--second-background-color);
+    width: 20rem;
+    height: 16rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.create-task-button {
+    width: 6rem;
+    height: 2rem;
+    background-color: var(--green-button-color);
+}
+
+.create-task-button:hover { 
+    background-color: var(--green-button-hover-color);
+}

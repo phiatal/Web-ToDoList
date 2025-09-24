@@ -1,0 +1,68 @@
+:root {
+    --main-background-color: #3b3b3b;
+    --second-background-color: #323232;
+    --third-background-color: #464646;
+    --main-text-color: #a9a9a9;
+    --red-button-color: #b53e3e;
+    --red-button-hover-color: #c74141;
+    --green-button-color: #66c74e;
+    --green-button-hover-color: #6dd154;
+}
+
+html, body{
+    background-color: var(--main-background-color);
+    color: var(--main-text-color);
+    font-family: "JetBrains Mono", monospace;
+    height: 100vh;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    gap: 20rem;
+    margin-top: 6vh;
+}
+
+input {
+    font-family: "JetBrains Mono", monospace;
+}
+
+.default-button {
+    color: black;
+    border: none;
+    width: 1.3rem;
+    height: 1.3rem;
+}
+
+.default-button:hover {
+    cursor: pointer;
+}
+
+.default-input {
+    background-color: var(--first-background-color);
+    color: var(--main-text-color);
+    border: none;
+    border-bottom: solid 0.1rem var(--third-background-color);
+    text-align: center;
+    outline: none;
+    width: 14rem;
+    height: 2rem;
+    transition: border 0.2s ease;
+    font-size: 1rem;
+}
+
+.default-input:focus {
+    caret-color: var(--main-text-color);
+    border-bottom: solid 0.3rem var(--third-background-color);
+}
+
+.default-input:focus::placeholder {
+    color: transparent;
+}
